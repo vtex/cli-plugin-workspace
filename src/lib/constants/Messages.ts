@@ -48,12 +48,12 @@ export const Messages = {
     `\n\n  ` +
     `${chalk.bold(
       `You can try to resolve the conflicts above with any request on workspace ` +
-        `${ColorifyConstants.ID(workspace)} that interacts with the conficting data.`
+        `${ColorifyConstants.ID(workspace)} that interacts with the conflicting data.`
     )}` +
     `\n  ` +
     `By doing so, you allow the service that handles the data to resolve any conflicts before the workspace promotion.` +
     `\n\n  ` +
-    `To see alternatives conflict resolution strategies for promoting workspaces, ` +
+    `To see alternative conflict resolution strategies for promoting workspaces, ` +
     `run ${ColorifyConstants.COMMAND_OR_VTEX_REF('vtex workspace promote --help')}.` +
     `\n`,
   CONFLICTING_BUCKET_DESCRIPTOR: (bucket: string, app: string) =>
